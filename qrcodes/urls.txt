@@ -1,0 +1,11 @@
+home	https://verkerkand-cyber.github.io/edenvale-demos/
+route	https://verkerkand-cyber.github.io/edenvale-demos/route.html
+mtts-panel-beater	https://verkerkand-cyber.github.io/edenvale-demos/mtts-panel-beater/
+the-little-shovel	https://verkerkand-cyber.github.io/edenvale-demos/the-little-shovel/
+eden-tailors	https://verkerkand-cyber.github.io/edenvale-demos/eden-tailors/
+t-zing-hair-design	https://verkerkand-cyber.github.io/edenvale-demos/t-zing-hair-design/
+sallys-flowers	https://verkerkand-cyber.github.io/edenvale-demos/sallys-flowers/
+mbuzi-farm-meats	https://verkerkand-cyber.github.io/edenvale-demos/mbuzi-farm-meats/
+cup-n-cakery	https://verkerkand-cyber.github.io/edenvale-demos/cup-n-cakery/
+sat-maps	https://www.google.com/maps/dir/Highway+Gardens,+Edenvale/4+Diagonal+Road,+Eastleigh,+Edenvale+1609/29+Voortrekker+Avenue,+Edenvale+1609/57a+Van+Riebeeck+Avenue,+Edenvale+1609/46+Dunvegan+Avenue,+Dunvegan,+Edenvale+1609/Shop+5+Glen+Curve,+Elm+Street,+Dowerglen,+Edenvale/9+Geelhout+Avenue,+Marais+Steyn+Park,+Edenvale+1609/Shop+5,+38+Harris+Street,+Edenglen+Village,+Edenvale+1609
+sun-maps	https://www.google.com/maps/dir/Highway+Gardens,+Edenvale/4+Diagonal+Road,+Eastleigh,+Edenvale+1609/9+Geelhout+Avenue,+Marais+Steyn+Park,+Edenvale+1609

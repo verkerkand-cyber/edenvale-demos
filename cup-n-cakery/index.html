@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cup ’n Cakery Coffee Shop | Edenglen, Edenvale</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{
+  --cream:#FBF6EE;
+  --foam:#FFFCF8;
+  --paper:#F3E6D4;
+  --ink:#2C1A12;
+  --coffee:#4A2E22;
+  --red:#C0392B;
+  --red-deep:#8E2A22;
+  --gold:#C4A15A;
+  --butter:#EAD7A8;
+  --terracotta:#A85A3A;
+  --muted:#7A6456;
+  --line:#E4D2BC;
+  --whatsapp:#128C4B;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--cream);color:var(--ink);font-family:"Outfit",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1080px, calc(100% - 32px));margin:0 auto}
+.top{position:sticky;top:0;z-index:20;background:rgba(251,246,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-name{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.05rem;line-height:1.1;color:var(--coffee)}
+.brand-name span{display:block;font-family:"Outfit",sans-serif;font-weight:500;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.acts{display:flex;gap:8px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:10px 14px;font-weight:600;font-size:.86rem;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.btn-wa{background:var(--whatsapp);color:#fff}
+.btn-call{background:var(--red);color:#fff}
+.btn-ghost{background:transparent;color:var(--coffee);border-color:var(--line)}
+.btn-dark{background:var(--coffee);color:var(--foam)}
+.hero{padding:28px 0 18px;background:
+  radial-gradient(1200px 280px at 80% -10%, rgba(192,57,43,.12), transparent 60%),
+  linear-gradient(180deg, #F8EFE2 0%, var(--cream) 100%)}
+.hero-grid{display:grid;gap:22px}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(1.85rem, 6vw, 3.3rem);line-height:1.12;margin:0 0 12px;color:var(--coffee);letter-spacing:-.02em}
+.lede{font-size:1.05rem;color:var(--coffee);margin:0 0 18px;max-width:34em}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.82rem;font-weight:600;color:var(--red-deep);margin-bottom:16px}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block}
+.hero-panel{background:var(--foam);border:1px solid var(--line);border-radius:22px;padding:18px 18px 16px;box-shadow:0 10px 30px rgba(44,26,18,.05)}
+.hero-panel h2{font-family:"Fraunces",Georgia,serif;font-size:1.15rem;margin:0 0 10px;color:var(--coffee)}
+.hours{width:100%;border-collapse:collapse;font-size:.92rem}
+.hours th{text-align:left;font-weight:500;color:var(--muted);padding:6px 8px 6px 0}
+.hours td{text-align:right;font-weight:600;padding:6px 0}
+.hours tr + tr th,.hours tr + tr td{border-top:1px solid var(--line)}
+.note{margin:10px 0 0;font-size:.78rem;color:var(--muted)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+section{padding:34px 0}
+.sec-kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--red);margin:0 0 6px}
+h2.sec{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.6rem, 4vw, 2.2rem);margin:0 0 10px;color:var(--coffee);letter-spacing:-.02em}
+.intro{margin:0 0 20px;color:var(--coffee);max-width:38em}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--foam);border:1px solid var(--line);border-radius:18px;padding:16px}
+.card h3{margin:0 0 6px;font-family:"Fraunces",Georgia,serif;font-size:1.12rem;color:var(--coffee)}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.steps{display:grid;gap:12px}
+.step{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start;background:var(--foam);border:1px solid var(--line);border-radius:16px;padding:14px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-weight:700}
+.specials{display:grid;gap:12px}
+.special{background:var(--foam);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start}
+.special h3{margin:0;font-size:1rem;font-family:"Fraunces",serif;color:var(--coffee)}
+.special .when{font-size:.75rem;color:var(--muted);margin:3px 0 0}
+.price{font-family:"Fraunces",serif;font-weight:700;font-size:1.15rem;color:var(--red-deep);white-space:nowrap}
+.ask{font-size:.78rem;color:var(--muted);font-weight:600;border:1px dashed var(--terracotta);border-radius:8px;padding:4px 8px;white-space:nowrap}
+.fine{margin:12px 0 0;font-size:.8rem;color:var(--muted)}
+.xmas{background:
+  linear-gradient(180deg, #3E241C 0%, #2C1A12 100%);
+  color:#F8EFE2}
+.xmas .sec-kicker{color:#EAD7A8}
+.xmas h2.sec{color:#FFF8F0}
+.xmas .intro{color:#E8D5C4}
+.event{background:rgba(255,252,247,.08);border:1px solid rgba(234,215,168,.28);border-radius:20px;padding:18px;margin-bottom:14px}
+.event h3{font-family:"Fraunces",serif;margin:0 0 8px;font-size:1.3rem;color:#FFF8F0}
+.event p{margin:0 0 8px;color:#E8D5C4}
+.event p:last-child{margin-bottom:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tag{background:rgba(234,215,168,.15);border:1px solid rgba(234,215,168,.3);border-radius:999px;padding:6px 10px;font-size:.78rem;font-weight:600;color:#EAD7A8}
+.slots{display:grid;gap:10px;margin-top:14px}
+.slot{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--foam);color:var(--ink);border-radius:14px;padding:12px 14px}
+.slot strong{display:block;font-size:.95rem}
+.slot span{font-size:.8rem;color:var(--muted)}
+.price-ok{font-family:"Fraunces",serif;font-weight:700;color:var(--red-deep)}
+.placeholder{font-size:.75rem;font-weight:700;color:var(--terracotta);border:1px dashed var(--terracotta);border-radius:8px;padding:5px 8px;text-align:right;max-width:11.5em;line-height:1.3}
+.visit{display:grid;gap:16px}
+.maplink{display:inline-block;margin-top:8px;font-weight:600;color:var(--red-deep)}
+footer{border-top:1px solid var(--line);padding:22px 0 28px;color:var(--muted);font-size:.78rem;text-align:center}
+.demo{margin-top:8px;font-size:.72rem;letter-spacing:.04em;color:#9A8373}
+@media(min-width:760px){
+  .hero-grid{grid-template-columns:1.2fr .8fr;align-items:center}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .specials{grid-template-columns:1fr 1fr}
+  .visit{grid-template-columns:1.1fr .9fr;align-items:start}
+  .slots{grid-template-columns:1fr 1fr}
+  .top-inner{padding:12px 0}
+}
+@media(max-width:419px){
+  .btn{padding:10px 11px;font-size:.8rem}
+  .cards{grid-template-columns:1fr}
+  .special{grid-template-columns:1fr}
+}
+
+    .brand svg{width:54px;height:38px;display:block;flex:0 0 auto}
+    .brand-name{white-space:nowrap}
+    .hero-copy{min-width:0}
+    .hero-photo-wrap{margin:4px 0 0}
+    .hero-photo-wrap img{
+      width:100%;height:auto;aspect-ratio:4/3;
+      object-fit:cover;object-position:50% 20%;
+      border-radius:18px;display:block;
+      box-shadow:0 10px 28px rgba(42,24,16,.16);
+    }
+    .hero-photo-wrap .photo-caption{
+      margin:.45rem 0 0;font-size:.78rem;color:#6a5848;
+      font-style:italic;line-height:1.35;
+    }
+    @media(min-width:760px){
+      .hero-grid{grid-template-columns:1.2fr .8fr;align-items:start}
+      .hero-copy{grid-column:1;grid-row:1}
+      .hero-panel{grid-column:2;grid-row:1}
+      .hero-photo-wrap{grid-column:1 / -1;grid-row:2;margin-top:6px}
+      .hero-photo-wrap img{aspect-ratio:16/10;max-height:440px;object-position:50% 22%}
+    }
+
+  
+  .demo-banner{margin:0;padding:7px 16px;background:#2C1A12;color:#F7F0E6;font-size:.72rem;line-height:1.4;text-align:center;letter-spacing:.01em}
+  .demo-banner strong{font-weight:700}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A red coffee cup beside a wedge of cheesecake">
+  <!-- soft contact shadows -->
+  <ellipse cx="70" cy="126" rx="46" ry="7" fill="rgba(80,40,20,.18)"/>
+  <ellipse cx="150" cy="126" rx="36" ry="6" fill="rgba(80,40,20,.18)"/>
+  <!-- steam -->
+  <g fill="none" stroke="#E8C9A0" stroke-width="3.1" stroke-linecap="round">
+    <path d="M58 50 C56 42, 64 38, 60 30 C56 22, 64 18, 62 11"/>
+    <path d="M70 48 C72 40, 66 36, 70 28 C74 20, 66 16, 70 9"/>
+    <path d="M82 50 C84 42, 78 38, 82 30 C86 22, 78 18, 80 12"/>
+  </g>
+  <!-- saucer -->
+  <ellipse cx="70" cy="122" rx="44" ry="10" fill="#C62828"/>
+  <ellipse cx="70" cy="119" rx="40" ry="8" fill="#F6E6C8"/>
+  <ellipse cx="70" cy="117" rx="24" ry="3.6" fill="#C62828" opacity="0.22"/>
+  <!-- handle on the left, away from the cheesecake -->
+  <path d="M32 74 C10 74, 8 108, 32 110" fill="none" stroke="#C62828" stroke-width="9" stroke-linecap="round"/>
+  <path d="M32 77 C14 78, 13 105, 32 107" fill="none" stroke="#E24A4A" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <!-- cup body -->
+  <path d="M38 66 C36 112, 50 120, 70 120 C90 120, 104 112, 102 66 Z" fill="#C62828"/>
+  <path d="M48 74 C48 104, 56 112, 66 112 C60 112, 52 100, 52 78 Z" fill="#E24A4A" opacity="0.3"/>
+  <!-- rim and coffee -->
+  <ellipse cx="70" cy="66" rx="34" ry="11.5" fill="#E24A4A"/>
+  <ellipse cx="70" cy="64" rx="28" ry="8.2" fill="#3A1C10"/>
+  <ellipse cx="62" cy="62" rx="10" ry="3" fill="#fff" opacity="0.2"/>
+  
+  <!-- plate under the wedge -->
+  <ellipse cx="148" cy="122" rx="38" ry="8" fill="#EFE0C4"/>
+  <ellipse cx="148" cy="120" rx="30" ry="4.6" fill="#fff" opacity="0.3"/>
+  <!-- WEDGE: top is a triangle pointing to a sharp tip at back-right. -->
+  <!-- side face (tapers to the tip) -->
+  <path d="M150 64 L190 36 L190 84 L150 116 Z" fill="#E6C894"/>
+  <!-- front cut face (the wide, recognizable slice front) -->
+  <path d="M98 54 L150 64 L150 116 L98 102 Z" fill="#F3E0B8"/>
+  <!-- top surface: true triangle / pie wedge -->
+  <path d="M98 54 L150 64 L190 36 Z" fill="#FFF8EA"/>
+  <path d="M108 55 L148 62 L184 38" fill="none" stroke="#fff" stroke-width="1.3" opacity="0.65"/>
+  <!-- crust lip around the top perimeter -->
+  <path d="M98 54 L150 64 L190 36 Z" fill="none" stroke="#C4842A" stroke-width="3.3" stroke-linejoin="round"/>
+  <!-- crust front band -->
+  <path d="M98 94 L150 108 L150 116 L98 102 Z" fill="#C4842A"/>
+  <path d="M98 94 L150 108" fill="none" stroke="#8A4E14" stroke-width="1" opacity="0.45"/>
+  <!-- crust side band, tapering to the tip -->
+  <path d="M150 108 L190 78 L190 84 L150 116 Z" fill="#8A4E14"/>
+  <!-- berry drizzle along the top of the wedge + one short drip down the cut -->
+  <path d="M118 56 C136 50, 154 60, 176 44" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M128 60 C130 72, 124 80, 130 90" fill="none" stroke="#C62828" stroke-width="1.9" stroke-linecap="round" opacity="0.9"/>
+  <!-- berries clustered on the top of the wedge -->
+  <ellipse cx="138" cy="52" rx="7" ry="5.6" fill="#C62828"/>
+  <ellipse cx="136.5" cy="50.4" rx="2.3" ry="1.6" fill="#fff" opacity="0.35"/>
+  <ellipse cx="150" cy="50" rx="5.8" ry="4.8" fill="#8B1818"/>
+  <ellipse cx="144" cy="46.5" rx="5.4" ry="4.6" fill="#C62828"/>
+  <ellipse cx="142.8" cy="45.2" rx="1.6" ry="1.1" fill="#fff" opacity="0.3"/>
+  <ellipse cx="143.5" cy="41" rx="3" ry="1.35" fill="#3D6B3D" transform="rotate(-30 143.5 41)"/>
+  <ellipse cx="148.4" cy="40.4" rx="2.5" ry="1.15" fill="#2E552E" transform="rotate(28 148.4 40.4)"/>
+</svg>
+      <div class="brand-name">Cup ’n Cakery<span>Coffee Shop</span></div>
+    </a>
+    <div class="acts">
+      <a class="btn btn-wa" href="https://wa.me/27826747079?text=Hi%20Cup%20%27n%20Cakery%2C%20I%27d%20like%20to%20place%20an%20order">WhatsApp</a>
+      <a class="btn btn-call" href="tel:+27826747079">Call</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="chip"><i></i> Extended festive hours until 21 December 2026</div>
+        <h1>Good food, great coffee and a warm welcome.</h1>
+        <p class="lede">Gourmet breakfasts, homemade lunches, cakes and burgers in Edenglen Village. Order the Meal of the Day on WhatsApp, or come in and take a table.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/27826747079?text=Hi%20Cup%20%27n%20Cakery%2C%20I%27d%20like%20to%20place%20an%20order">Order on WhatsApp</a>
+          <a class="btn btn-ghost" href="#december">This December</a>
+        </div>
+      </div>
+      <figure class="hero-photo-wrap">
+        <img src="sample-placeholder-photo.jpg" alt="Sample placeholder photograph of a family enjoying coffee and cheesecake at a sunny neighbourhood café. This is not a photograph of Cup ’n Cakery’s shop, and can be swapped for a real picture of the café.">
+        <figcaption class="photo-caption">Sample placeholder photograph — we will replace this with a real picture of your café once you say yes.</figcaption>
+      </figure>
+      <aside class="hero-panel">
+        <h2>Festive season hours</h2>
+        <p style="margin:0 0 10px;font-size:.86rem;color:var(--muted)">As posted by the shop for 2 November – 21 December 2026</p>
+        <table class="hours">
+          <tr><th>Monday &amp; Tuesday</th><td>08:30 – 17:00</td></tr>
+          <tr><th>Wednesday &amp; Thursday</th><td>08:30 – 19:00</td></tr>
+          <tr><th>Friday</th><td>08:30 – 20:00</td></tr>
+          <tr><th>Saturday</th><td>08:30 – 16:00</td></tr>
+          <tr><th>Sunday</th><td>Closed</td></tr>
+        </table>
+        <p class="note">Usual hours, as posted before the festive season: Monday–Friday 08:00–16:30, Saturday 08:00–14:00.</p>
+      </aside>
+
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <p class="sec-kicker">On the menu</p>
+      <h2 class="sec">What we love to serve</h2>
+      <p class="intro">Just as the shop describes itself: gourmet breakfasts, delicious lunches, mouth-watering cakes — and those homemade burgers.</p>
+      <div class="cards">
+        <article class="card"><h3>Breakfast</h3><p>Start the morning with a proper sit-down breakfast in Edenglen Village.</p></article>
+        <article class="card"><h3>Homestyle lunches</h3><p>Weekday Meal of the Day specials, made fresh and posted on Facebook.</p></article>
+        <article class="card"><h3>Cakes &amp; coffee</h3><p>A slice of cake and a cup of coffee — stay a while, or take something sweet home.</p></article>
+        <article class="card"><h3>Homemade burgers</h3><p>A shop favourite, ready for lunch or an early festive-season dinner.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <p class="sec-kicker">Weekday specials</p>
+      <h2 class="sec">How to order the Meal of the Day</h2>
+      <p class="intro">The shop posts a new homemade lunch on weekdays. Prices and cut-off times are given with each day’s post. Payment is by proof of payment sent privately on WhatsApp.</p>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><strong>Check the day’s meal</strong><p style="margin:4px 0 0;color:var(--muted)">The meal, price and order cut-off are posted each weekday.</p></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Order before the cut-off</strong><p style="margin:4px 0 0;color:var(--muted)">Recent posts have asked for orders before 11:00 or 12:00, depending on the day.</p></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Send proof of payment on WhatsApp</strong><p style="margin:4px 0 0;color:var(--muted)">Send your POP privately to 082 674 7079, as the shop requests.</p></div></div>
+      </div>
+      <p class="fine">Recent weekday specials, shown only as examples of meals already advertised — these were one-day specials, not a standing price list.</p>
+      <div class="specials" style="margin-top:12px">
+        <article class="special"><div><h3>Tender chicken fillets with honey mustard sauce</h3><p class="when">Posted 5 November 2026 · with rice and glazed carrots · order by 12:00</p></div><div class="price">R90</div></article>
+        <article class="special"><div><h3>Spaghetti bolognese</h3><p class="when">Posted 3 November 2026 · with cheese and mixed vegetables · order by 12:00</p></div><div class="ask">Price as posted on the day</div></article>
+        <article class="special"><div><h3>Beef cottage pie</h3><p class="when">Posted 2 November 2026 · creamy mash and mixed vegetables · order by 11:00</p></div><div class="price">R120</div></article>
+        <article class="special"><div><h3>Golden fish cakes with lemon butter sauce</h3><p class="when">Posted 29 October 2026 · baked potatoes and vegetables · order by 11:00</p></div><div class="price">R70</div></article>
+        <article class="special"><div><h3>Chicken à la king</h3><p class="when">Posted 27 October 2026 · served over rice · order by 11:00</p></div><div class="price">R90</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="xmas" id="december">
+    <div class="wrap">
+      <p class="sec-kicker">December at the shop</p>
+      <h2 class="sec">A longer day, a festive table, and a morning of making.</h2>
+      <p class="intro">From 2 November to 21 December the shop is open later Wednesday to Saturday — time for an early dinner, a coffee after a busy day, a slice of cake, or a homemade burger with friends and family. All of this was announced by the shop on 28 October 2026.</p>
+
+      <div class="event">
+        <h3>Creative Summer Art Sessions</h3>
+        <p>A morning of art at the coffee shop, open to ages 16 and older. Food and drinks from Cup ’n Cakery are available at an additional cost. Book with Elizabeth — only 10 seats per session.</p>
+        <div class="meta">
+          <span class="tag">Thursday 3 December 2026</span>
+          <span class="tag">09:00 – 12:00</span>
+          <span class="tag">Ages 16+</span>
+          <span class="tag">R280 per person</span>
+        </div>
+        <div class="slots">
+          <div class="slot"><div><strong>Sun Print T-Shirt Session</strong><span>Make a unique design with sun printing.</span></div></div>
+          <div class="slot"><div><strong>Fabric Paint &amp; Words Session</strong><span>Paint and words, and leave with something you made.</span></div></div>
+        </div>
+      </div>
+
+      <div class="slots">
+        <div class="slot"><div><strong>Cakes &amp; sweet treats</strong><span>Treat yourself, or ask us about a festive cake.</span></div><div class="placeholder">[Add Your Special Price]</div></div>
+        <div class="slot"><div><strong>Year-end platters &amp; tables</strong><span>Ask about catering a closing lunch or family table.</span></div><div class="placeholder">[Add Your Special Price]</div></div>
+        <div class="slot"><div><strong>Gift vouchers</strong><span>A coffee, a breakfast, or a cake — a local gift.</span></div><div class="placeholder">[Add Your Special Price]</div></div>
+        <div class="slot"><div><strong>Early festive dinners</strong><span>Open until 19:00 Wed &amp; Thu, 20:00 Friday, 16:00 Saturday.</span></div><div class="price-ok">Come in</div></div>
+      </div>
+      <p class="fine" style="color:#E8D5C4">Placeholder prices are left blank on purpose. Only prices the shop has already posted appear as figures on this page.</p>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div>
+        <p class="sec-kicker">Visit us</p>
+        <h2 class="sec">Shop 5, 38 Harris Street, Edenglen Village, Edenvale</h2>
+        <p class="intro">You’ll also see the address written as Harris Road or Harris Avenue — it is the same shop, in Edenglen Village.</p>
+        <p style="margin:0 0 6px"><strong>WhatsApp or call</strong> 082 674 7079</p>
+        <p style="margin:0 0 6px"><strong>Email</strong> cupandcakerycoffee@gmail.com</p>
+        <a class="maplink" href="https://maps.google.com/?q=Shop+5,+38+Harris+Street,+Edenglen,+Edenvale">Open in Google Maps</a>
+      </div>
+      <aside class="hero-panel">
+        <h2>Talk to us</h2>
+        <p style="margin:0 0 14px;color:var(--muted);font-size:.92rem">Orders, bookings for 3 December, or a table in the shop — Elizabeth and the team are on 082 674 7079.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/27826747079?text=Hi%20Cup%20%27n%20Cakery%2C%20I%27d%20like%20to%20place%20an%20order">WhatsApp 082 674 7079</a>
+          <a class="btn btn-call" href="tel:+27826747079">Call the shop</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    Cup ’n Cakery Coffee Shop · Shop 5, 38 Harris Street, Edenglen Village, Edenvale
+    <div class="demo">Demo / sample design prepared for Cup ’n Cakery by Helpful AV. This is a sample, not the shop’s official website.</div>
+  </div>
+</footer>
+</body>
+</html>
