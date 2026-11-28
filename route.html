@@ -38,15 +38,25 @@
   .shared li{margin:0 0 6px}
   footer{font-size:.8rem;color:var(--muted);margin-top:18px}
   @media print{
-    @page{size:A4;margin:9mm 9mm 11mm}
-    body{background:#fff}
+    @page{size:A4;margin:8mm 8mm 9mm}
+    html,body{background:#fff;font-size:8.15pt;line-height:1.28}
     .banner,.noprint{display:none !important}
     .wrap{width:auto;padding:0;max-width:none}
-    h1{font-size:16.5pt;margin-bottom:4pt}
-    h2{font-size:12pt;margin:10pt 0 6pt;break-after:avoid}
-    .shop,.shared,.warn{border-radius:6pt;padding:8pt 9pt;margin:0 0 7pt}
-    .qr{width:58px;height:58px;flex-basis:58px}
-    .pitch{font-size:8.6pt}
+    h1{font-size:14.5pt;margin:0 0 2pt}
+    .lede,.meta{font-size:7.6pt;margin:0 0 5pt}
+    h2{font-size:10pt;margin:7pt 0 4pt;break-after:avoid}
+    h3{font-size:9.2pt}
+    .shop,.shared,.warn{border-radius:4pt;padding:5pt 6.5pt;margin:0 0 4.5pt;break-inside:avoid}
+    .ord{flex-basis:18pt;width:18pt;height:18pt;font-size:8pt}
+    .qr{width:42px;height:42px;flex-basis:42px;padding:1px}
+    .when{font-size:7pt}
+    .addr{font-size:8pt;margin:2pt 0}
+    .links{font-size:7.4pt;margin:2pt 0}
+    .pitch{font-size:7.6pt;margin:4pt 0 0;padding-top:3.5pt}
+    .pitch p{margin:0 0 2pt}
+    .shared{font-size:7.6pt}
+    .shared li{margin:0 0 2pt}
+    footer{font-size:7pt;margin-top:6pt}
     a{color:inherit;text-decoration:none}
     a[href]::after{content:none !important}
   }
@@ -62,6 +72,7 @@
     <a class="btn alt" href="https://www.google.com/maps/dir/Highway+Gardens,+Edenvale/4+Diagonal+Road,+Eastleigh,+Edenvale+1609/29+Voortrekker+Avenue,+Edenvale+1609/57a+Van+Riebeeck+Avenue,+Edenvale+1609/46+Dunvegan+Avenue,+Dunvegan,+Edenvale+1609/Shop+5+Glen+Curve,+Elm+Street,+Dowerglen,+Edenvale/9+Geelhout+Avenue,+Marais+Steyn+Park,+Edenvale+1609/Shop+5,+38+Harris+Street,+Edenglen+Village,+Edenvale+1609">Saturday Maps route</a>
     <a class="btn" href="https://www.google.com/maps/dir/Highway+Gardens,+Edenvale/4+Diagonal+Road,+Eastleigh,+Edenvale+1609/9+Geelhout+Avenue,+Marais+Steyn+Park,+Edenvale+1609">Sunday Maps route</a>
     <a class="btn ghost" href="./">All demo sites</a>
+    <a class="btn ghost" href="route.pdf">Download A4 PDF</a>
   </div>
 
   <div class="warn">
@@ -121,7 +132,7 @@
           Weekdays roughly 09:30–17:00 (maps: Thursday until 17:30; Facebook listing: Thu 09:30–17:00). Saturday: maps 09:30–13:30 / Facebook listing 09:30–12:45. Sunday closed.<br>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=29%20Voortrekker%20Avenue%2C%20Edenvale%2C%201609">Google Maps</a>
         </p>
-        <div class="links"><a href="the-little-shovel/">Open demo site</a></div>
+        <div class="links"><a href="the-little-shovel/">Open demo site</a> <span>verkerkand-cyber.github.io/edenvale-demos/the-little-shovel/</span></div>
       </div>
       <img class="qr" src="qrcodes/the-little-shovel.png" alt="QR code for The Little Shovel demo site">
     </div>
@@ -145,7 +156,7 @@
           Hours (live maps): Mon–Fri 08:00–17:00 · Sat 08:00–13:00 · Sunday closed<br>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=57a%20Van%20Riebeeck%20Avenue%2C%20Edenvale%2C%201609">Google Maps</a>
         </p>
-        <div class="links"><a href="eden-tailors/">Open demo site</a></div>
+        <div class="links"><a href="eden-tailors/">Open demo site</a> <span>verkerkand-cyber.github.io/edenvale-demos/eden-tailors/</span></div>
       </div>
       <img class="qr" src="qrcodes/eden-tailors.png" alt="QR code for the Eden Tailors demo site">
     </div>
@@ -169,7 +180,7 @@
           Hours: Tue–Sat 08:00–17:00 · closed Sunday and Monday<br>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Shop%201%2C%20Dunvegan%20Blvd%2C%2046%20Dunvegan%20Avenue%2C%20Dunvegan%2C%20Edenvale%2C%201609">Google Maps</a>
         </p>
-        <div class="links"><a href="t-zing-hair-design/">Open demo site</a></div>
+        <div class="links"><a href="t-zing-hair-design/">Open demo site</a> <span>verkerkand-cyber.github.io/edenvale-demos/t-zing-hair-design/</span></div>
       </div>
       <img class="qr" src="qrcodes/t-zing-hair-design.png" alt="QR code for the T-zing demo site">
     </div>
@@ -194,7 +205,7 @@
           Line on file: “Simple. Sophisticated. Timeless.”<br>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Shop%205%2C%20Glen%20Curve%20Shopping%20Centre%2C%20Elm%20Street%2C%20Dowerglen%2C%20Edenvale">Google Maps</a>
         </p>
-        <div class="links"><a href="sallys-flowers/">Open demo site</a></div>
+        <div class="links"><a href="sallys-flowers/">Open demo site</a> <span>verkerkand-cyber.github.io/edenvale-demos/sallys-flowers/</span></div>
       </div>
       <img class="qr" src="qrcodes/sallys-flowers.png" alt="QR code for the Sally’s demo site">
     </div>
@@ -218,7 +229,7 @@
           Hours: daily, including Sunday, 09:00–20:00<br>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=9%20Geelhout%20Avenue%2C%20Marais%20Steyn%20Park%2C%20Edenvale%2C%201609">Google Maps</a>
         </p>
-        <div class="links"><a href="mbuzi-farm-meats/">Open demo site</a></div>
+        <div class="links"><a href="mbuzi-farm-meats/">Open demo site</a> <span>verkerkand-cyber.github.io/edenvale-demos/mbuzi-farm-meats/</span></div>
       </div>
       <img class="qr" src="qrcodes/mbuzi-farm-meats.png" alt="QR code for the Mbuzi demo site">
     </div>
@@ -243,7 +254,7 @@
           Art sessions: Thursday 3 December 2026, 09:00–12:00, ages 16+, R280 pp (posted).<br>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Shop%205%2C%2038%20Harris%20Street%2C%20Edenglen%20Village%2C%20Edenvale%2C%201609">Google Maps</a>
         </p>
-        <div class="links"><a href="cup-n-cakery/">Open demo site</a></div>
+        <div class="links"><a href="cup-n-cakery/">Open demo site</a> <span>verkerkand-cyber.github.io/edenvale-demos/cup-n-cakery/</span></div>
       </div>
       <img class="qr" src="qrcodes/cup-n-cakery.png" alt="QR code for the Cup ’n Cakery demo site">
     </div>
