@@ -1,19 +1,20 @@
-# Edenvale route sheet — Saturday 28 & Sunday 29 November 2026
+# Edenvale route sheet — Saturday 5 & Sunday 6 December 2026
 
 **Helpful AV walk-ins, starting from Highway Gardens, Edenvale.** Hours and phones below are verified facts. Confirm anything flagged at the door. Drive times are not quoted — these are short local hops, but Saturday traffic varies.
 
 **Live demos (open on your phone):** https://verkerkand-cyber.github.io/edenvale-demos/  
 **This route sheet (phone):** https://verkerkand-cyber.github.io/edenvale-demos/route.html  
-**Print pack:** `/workspace/sales/print-pack/saturday-walk-in-print-pack-v2.pdf`
+**Print pack:** `/workspace/sales/print-pack/saturday-walk-in-print-pack-v3.pdf`  
+Hours re-checked Friday 4 December 2026 (SAST) and were unchanged.
 
 These demo sites are sample designs prepared by Helpful AV, not the shops’ official websites. They are set to noindex. Photos marked as samples are placeholders.
 
 ## Confirm at the door
 
 - **The Little Shovel Saturday close conflicts:** live maps 09:30–13:30 vs a Facebook-linked listing 09:30–12:45. Arrive **before 12:30**. Thursday close also differs (maps 17:30 vs Facebook 17:00).
-- **Eden Tailors:** use live maps — Mon–Fri 08:00–17:00, Sat 08:00–13:00, **Sunday closed**. An older directory listed a Sunday morning; do not advertise it.
+- **Eden Tailors:** use live maps — Mon–Fri 08:00–17:00, Sat 08:00–13:00, **Sunday closed**. An older directory still lists Sunday 09:00–12:00; do not advertise it — **check at the door**. Hours otherwise re-checked Friday 4 December and were unchanged.
 - **T-zing** is Shop 1, Dunvegan Blvd, 46 Dunvegan Avenue (011 453 6631) — **not** the Bedfordview “Blue Door” salon at 50 Van Buuren Road (082 856 4330).
-- No prices were posted for any of these shops except Cup’s R280 art session (already posted). Do not invent prices.
+- No current prices were posted for any of these shops. Do not invent prices. Do **not** pitch Cup’s past 3 December art session (R280) or the expired R10 burger offer.
 - **T-zing and The Little Shovel are landline only.** Do not invent a WhatsApp number.
 
 ## The pitch you use at every door
@@ -39,7 +40,7 @@ If they say yes: take a WhatsApp number and sort payment on the spot.
 
 ---
 
-## Saturday 28 November — suggested drive order
+## Saturday 5 December — suggested drive order
 
 Loop from Highway Gardens: **Eastleigh first** (earliest open), then **Edenvale CBD before the midday closes**, Dunvegan, Dowerglen / Marais Steyn Park, then **Edenglen on the way home before Cup closes at 16:00**.
 
@@ -121,17 +122,17 @@ Loop from Highway Gardens: **Eastleigh first** (earliest open), then **Edenvale 
 - **Address:** Shop 5, 38 Harris Street, Edenglen Village, Edenvale, 1609
 - **Phone / WhatsApp:** 082 674 7079 ([wa.me/27826747079](https://wa.me/27826747079))
 - **Email:** cupandcakerycoffee@gmail.com
-- **Festive hours (as posted, 2 Nov–21 Dec 2026):** Mon–Tue 08:30–17:00 · Wed–Thu 08:30–19:00 · Fri 08:30–20:00 · Sat 08:30–16:00 · Sunday closed
-- **Posted special:** Art sessions, Thursday 3 December 2026, 09:00–12:00, ages 16+, R280 pp
+- **Festive hours (as posted, 2 Nov–21 Dec 2026; re-checked 4 Dec, unchanged):** Mon–Tue 08:30–17:00 · Wed–Thu 08:30–19:00 · Fri 08:30–20:00 · Sat 08:30–16:00 · Sunday closed
+- **Talking point (as they recently posted):** “WE’RE CELEBRATING 1 YEAR!” They now prefer groups of 4–15. Do not pitch the past 3 December art session or the expired R10 burger offer.
 - **Maps:** [Google Maps](https://www.google.com/maps/search/?api=1&query=Shop%205%2C%2038%20Harris%20Street%2C%20Edenglen%20Village%2C%20Edenvale%2C%201609)
 - **Demo:** https://verkerkand-cyber.github.io/edenvale-demos/cup-n-cakery/
-- **Gap:** Festive hours and the art session are already posted, but there is still no working website. Do **not** mention a kids’ play area (not verified). Do **not** use the expired R10 burger offer.
-- **Ask:** “Both marks have your cheesecake slice and the coffee cup — Option A is red-and-cream, Option B is espresso and gold. Which one should go on the card?”
-- **Objection — “We’re already busy on Facebook.”** “We matched what you already post — the festive hours and the R280 art session — so people who Google you find the same facts, plus a WhatsApp button.”
+- **Gap:** Festive hours are still posted (until 21 December) and they recently posted “WE’RE CELEBRATING 1 YEAR!”, but there is still no working website. They now prefer groups of 4–15. Do **not** mention a kids’ play area (not verified). Do **not** pitch the 3 December art session (it has already run) or the expired R10 burger offer.
+- **Ask:** “Both marks have your cheesecake slice and the coffee cup — Option A is red-and-cream, Option B is espresso and gold. Which one should go on the card? And for the flyer, shall we lead with your ‘WE’RE CELEBRATING 1 YEAR!’ post, and a table for groups of 4–15, with a price you give us?”
+- **Objection — “We’re already busy on Facebook.”** “We matched what you already post — the festive hours and your 1-year celebration — so people who Google you find the same story, plus a WhatsApp button.”
 
 ---
 
-## Sunday 29 November — only two shops are open
+## Sunday 6 December — only two shops are open
 
 T-zing, The Little Shovel, Eden Tailors, Sally’s and Cup are Sunday closed on live maps.
 
