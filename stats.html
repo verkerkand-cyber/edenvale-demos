@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en-ZA"><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Demo site visits</title>
+<style>body{margin:0;background:#FBF6EE;color:#2C1A12;font-family:system-ui,Arial,sans-serif}main{max-width:560px;margin:auto;padding:16px}h1{font-size:1.4rem;margin:0 0 4px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:10px;border-bottom:1px solid #E4D2BC;text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:.8rem;color:#7A6456}td.n{font-weight:700;font-size:1.1rem}button{margin:12px 8px 0 0;padding:12px 14px;border-radius:10px;border:0;background:#2C1A12;color:#fff;font-weight:700}.note{font-size:.85rem;color:#5A4446}</style></head><body><main>
+<h1>Demo site visits</h1><p class="note">Visits = a person opening the site (one per browsing session). Devices = different phones/computers. Bots and WhatsApp link previews usually do not count.</p>
+<table><thead><tr><th>Shop</th><th>Visits</th><th>Devices</th></tr></thead><tbody id="b"></tbody></table>
+<button onclick="location.reload()">Refresh</button><button id="skip"></button>
+<p class="note" id="msg"></p>
+<script>
+var NS='hav-edenvale-e17dc6bedd',shops=[["mtts-panel-beater", "MTTS Panel Beater"], ["the-little-shovel", "The Little Shovel"], ["eden-tailors", "Eden Tailors & Dry Cleaners"], ["t-zing-hair-design", "T-zing Hair Design"], ["sallys-flowers", "Sally\u2019s Flowers & Gifts"], ["mbuzi-farm-meats", "Mbuzi Farm & Meats"], ["cup-n-cakery", "Cup \u2019n Cakery"]];
+var b=document.getElementById('b');
+function get(k){return fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+k).then(function(r){return r.json()}).then(function(j){return j.value||0}).catch(function(){return '?'})}
+shops.forEach(function(s){var tr=document.createElement('tr');tr.innerHTML='<td>'+s[1]+'</td><td class="n">…</td><td class="n">…</td>';b.appendChild(tr);
+get(s[0]+'-visits').then(function(v){tr.children[1].textContent=v});get(s[0]+'-devices').then(function(v){tr.children[2].textContent=v});});
+var sk=document.getElementById('skip');function ui(){var on=localStorage.getItem('hav_skip')==='1';sk.textContent=on?'This phone is NOT counted (tap to count again)':'Do not count this phone';}
+sk.onclick=function(){localStorage.setItem('hav_skip',localStorage.getItem('hav_skip')==='1'?'0':'1');ui()};ui();
+</script></main></body></html>
