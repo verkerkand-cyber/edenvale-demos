@@ -1,13 +1,13 @@
 # Edenvale route sheet — Saturday 5 & Sunday 6 December 2026
 
-**Helpful AV walk-ins, starting from Highway Gardens, Edenvale.** Hours and phones below are verified facts. Confirm anything flagged at the door. Drive times are not quoted — these are short local hops, but Saturday traffic varies.
+**App Stream Print walk-ins, starting from Highway Gardens, Edenvale.** Hours and phones below are verified facts. Confirm anything flagged at the door. Drive times are not quoted — these are short local hops, but Saturday traffic varies.
 
 **Live demos (open on your phone):** https://verkerkand-cyber.github.io/edenvale-demos/  
 **This route sheet (phone):** https://verkerkand-cyber.github.io/edenvale-demos/route.html  
 **Print pack:** `/workspace/sales/print-pack/saturday-walk-in-print-pack-v3.pdf`  
 Hours re-checked Friday 4 December 2026 (SAST) and were unchanged.
 
-These demo sites are sample designs prepared by Helpful AV, not the shops’ official websites. They are set to noindex. Photos marked as samples are placeholders.
+These demo sites are sample designs prepared by App Stream Print, not the shops’ official websites. They are set to noindex. Photos marked as samples are placeholders.
 
 ## Confirm at the door
 
