@@ -1,6 +1,6 @@
 # Edenvale walk-in demo sites
 
-Sample one-page websites prepared by Helpful AV for Saturday/Sunday 5–6 December 2026 walk-ins in Edenvale. **These are demos, not the shops’ official websites.** Photos marked as samples are placeholders.
+Sample one-page websites prepared by App Stream Print for Saturday/Sunday 5–6 December 2026 walk-ins in Edenvale. **These are demos, not the shops’ official websites.** Photos marked as samples are placeholders.
 
 The pages are set to `noindex` and `robots.txt` disallows crawlers, so they should not appear in Google as official sites.
 
